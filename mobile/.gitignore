@@ -1,0 +1,62 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+
+# Backend section
+backend/__pycache__/     ← Python creates these automatically (temporary)
+backend/*.pyc           ← Compiled Python files (temporary)
+backend/venv/           ← Virtual environment folder (large, recreatable)
+backend/.env            ← Secret keys/passwords (security risk)
+
+# Flutter section  
+mobile/build/           ← App build files (temporary, recreated each time)
+mobile/.dart_tool/      ← Flutter tools cache (temporary)
+mobile/android/.gradle/ ← Android build cache (temporary)
+
+# General
+.DS_Store               ← Mac system files (annoying)
+*.log                   ← Log files (temporary)
+.vscode/               ← Code editor settings (personal preference)
